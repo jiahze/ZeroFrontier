@@ -1,0 +1,277 @@
+{
+  "wasteland": {
+    "obstacleCount": 7,
+    "runs": [
+      {
+        "px": 544.4,
+        "py": 13.18,
+        "rx": -544.4,
+        "ry": -13.18,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -346.02,
+        "py": 494.88,
+        "rx": 346.02,
+        "ry": -494.88,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 117.89,
+        "py": 576.3,
+        "rx": -117.89,
+        "ry": -576.3,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 386.94,
+        "py": 436.95,
+        "rx": -386.94,
+        "ry": -436.95,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -508.33,
+        "py": -19.05,
+        "rx": 508.33,
+        "ry": 19.05,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 516.99,
+        "py": 76.75,
+        "rx": -516.99,
+        "ry": -76.75,
+        "clearSelf": true,
+        "clearRemote": true
+      }
+    ],
+    "unique": 6,
+    "allClear": true
+  },
+  "industrial": {
+    "obstacleCount": 7,
+    "runs": [
+      {
+        "px": 369.15,
+        "py": -396.45,
+        "rx": -369.15,
+        "ry": 396.45,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -493.78,
+        "py": 303.56,
+        "rx": 493.78,
+        "ry": -303.56,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -257.03,
+        "py": 553.19,
+        "rx": 257.03,
+        "ry": -553.19,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 401.74,
+        "py": 451.13,
+        "rx": -401.74,
+        "ry": -451.13,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -434.85,
+        "py": 383.82,
+        "rx": 434.85,
+        "ry": -383.82,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 533.31,
+        "py": 41.97,
+        "rx": -533.31,
+        "ry": -41.97,
+        "clearSelf": true,
+        "clearRemote": true
+      }
+    ],
+    "unique": 6,
+    "allClear": true
+  },
+  "ruins": {
+    "obstacleCount": 7,
+    "runs": [
+      {
+        "px": 527.94,
+        "py": -62.61,
+        "rx": -527.94,
+        "ry": 62.61,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -579.64,
+        "py": 45.96,
+        "rx": 579.64,
+        "ry": -45.96,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -343.26,
+        "py": -427.15,
+        "rx": 343.26,
+        "ry": 427.15,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 489.57,
+        "py": 174.46,
+        "rx": -489.57,
+        "ry": -174.46,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 482.43,
+        "py": 195.72,
+        "rx": -482.43,
+        "ry": -195.72,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -544.58,
+        "py": 259.54,
+        "rx": 544.58,
+        "ry": -259.54,
+        "clearSelf": true,
+        "clearRemote": true
+      }
+    ],
+    "unique": 6,
+    "allClear": true
+  },
+  "metro": {
+    "obstacleCount": 7,
+    "runs": [
+      {
+        "px": -397.29,
+        "py": 415.83,
+        "rx": 397.29,
+        "ry": -415.83,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -322.67,
+        "py": 453.3,
+        "rx": 322.67,
+        "ry": -453.3,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 500.68,
+        "py": -284.74,
+        "rx": -500.68,
+        "ry": 284.74,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 139.73,
+        "py": 599.55,
+        "rx": -139.73,
+        "ry": -599.55,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 464.86,
+        "py": -235.72,
+        "rx": -464.86,
+        "ry": 235.72,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 572.7,
+        "py": 9.98,
+        "rx": -572.7,
+        "ry": -9.98,
+        "clearSelf": true,
+        "clearRemote": true
+      }
+    ],
+    "unique": 6,
+    "allClear": true
+  },
+  "core": {
+    "obstacleCount": 7,
+    "runs": [
+      {
+        "px": -607.63,
+        "py": -90.76,
+        "rx": 607.63,
+        "ry": 90.76,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -582.53,
+        "py": 67.93,
+        "rx": 582.53,
+        "ry": -67.93,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 611.12,
+        "py": 14.1,
+        "rx": -611.12,
+        "ry": -14.1,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 555.2,
+        "py": -89.97,
+        "rx": -555.2,
+        "ry": 89.97,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": -206.17,
+        "py": -574.41,
+        "rx": 206.17,
+        "ry": 574.41,
+        "clearSelf": true,
+        "clearRemote": true
+      },
+      {
+        "px": 393.53,
+        "py": -404.1,
+        "rx": -393.53,
+        "ry": 404.1,
+        "clearSelf": true,
+        "clearRemote": true
+      }
+    ],
+    "unique": 6,
+    "allClear": true
+  }
+}

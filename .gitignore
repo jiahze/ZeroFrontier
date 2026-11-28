@@ -1,0 +1,20 @@
+# Cocos Creator generated
+library/
+temp/
+local/
+build/
+*.log
+
+# Dependencies
+node_modules/
+extensions/**/node_modules/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test output
+test-results/
+playwright-report/
