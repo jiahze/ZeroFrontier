@@ -117,4 +117,3 @@ $p.WaitForExit()
 ![拆分后军械库](images/refactor/refactor-online-armory.png)
 
 ![拆分后联机大厅](images/refactor/refactor-online-lobby.png)
-
