@@ -104,7 +104,7 @@ $p.WaitForExit()
 1. `ZeroFrontierMain.ts` 仍有约 4,828 行，主要剩玩法循环、敌人 AI、输入/音频/存档和部分菜单状态机。它已不再是“单脚本承载全部代码”，但仍偏大。
 2. `GameOnlineBase` 的宿主边界目前使用 `protected abstract xxx(...args: any[]): any` 过渡声明，类型约束偏弱。下一阶段应改为显式 `OnlineHost` 接口，按字段/方法逐项收窄。
 3. 尚未做真实双设备联机回归；本次只验证了联机大厅渲染与本地实战，未验证 TapTap 匹配、好友房跨端快照和断线重连。
-4. 拆分后的源码已同步到 `jiahze/Zero-frontier` 的 `main` 分支。
+4. 拆分后的源码已同步到 `jiahze/ZeroFrontier` 的 `main` 分支。
 5. 场景节点名 `MilkTeaShopMain` 是历史命名，当前组件仍挂在该节点；只影响可读性，不影响运行。
 6. 下一轮可按优先级继续拆：`meta/ArmoryController`（军械库/皮肤/升级购买）、`save/SaveService`（本地与云存档）、`audio/AudioSystem`（BGM/音效池）、`gameplay/CombatSystem`（子弹/命中/敌人推进）。
 
@@ -117,3 +117,4 @@ $p.WaitForExit()
 ![拆分后军械库](images/refactor/refactor-online-armory.png)
 
 ![拆分后联机大厅](images/refactor/refactor-online-lobby.png)
+
