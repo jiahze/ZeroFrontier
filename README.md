@@ -21,15 +21,32 @@
 ## 工程结构
 
 ```
-assets/                 Cocos 场景、脚本、美术与音频资源
-  scripts/ZeroFrontierMain.ts   主玩法、联机、相机、UI
-settings/               Cocos 项目设置
-profiles/               Cocos 编辑器配置
+assets/                         Cocos 场景、脚本、美术与音频资源
+  scripts/
+    ZeroFrontierMain.ts         主控制器：玩法循环、敌人 AI、输入、音频、存档
+    config/                     常量、静态数据、调色板
+    core/                       类型定义、组件状态基类
+    online/                     TapTap 联机、快照、1v1 权威、排行榜
+    render/                     Graphics、角色、武器、升级图标纯绘制
+    ui/                         菜单、军械库、联机大厅、HUD、结算绘制
+    utils/                      数学与格式化工具
+settings/                       Cocos 项目设置
+profiles/                       Cocos 编辑器配置
 extensions/
   taptap-minigame-tools/        TapTap 小游戏转换器源码（node_modules 未提交）
-tools/                  Web 构建验证、联机快照、出生点与相机测试脚本
-docs/                   开发日志、测试清单、版本说明
+tools/                          Web 构建验证、联机快照、出生点与相机测试脚本
+docs/                           开发日志、测试清单、版本说明、代码结构说明
 ```
+
+代码层级为 `ZeroFrontierMain → GameViewBase → GameOnlineBase → GameStateBase → Component`。详细职责与依赖规则见 `docs/CODE_ARCHITECTURE.md`。
+
+## 代码拆分
+
+2.2.8 源码已按工程职责拆分，不再由单个 `ZeroFrontierMain.ts` 承载全部实现：
+
+- 主控制器从约 10,000 行降到 4,828 行。
+- 数据/类型/常量、纯绘制、联机、视图、状态分别独立为 12 个 TypeScript 模块。
+- Web 构建与菜单、实战、军械库、联机大厅浏览器冒烟验证通过。
 
 ## 本地打开
 
